@@ -7,3 +7,11 @@ Use all commands in the documented order
 Mainly run "skeleton" task using `-o` (overwrite) if you have version control, as this will
 outline any updates you want to put into your application.
 Don't forget to sync files like `app.php` which are not necessarily under version control.
+
+Apply https://github.com/rectorphp/rector/tree/master/config/level/cakephp
+
+## Upgrading to 4.x
+
+Apply first everything up to latest 3.x upgrade.
+
+Use https://github.com/rectorphp/rector/tree/master/config/level/cakephp as soon as they exist
