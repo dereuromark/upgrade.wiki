@@ -18,3 +18,7 @@ Apply first everything up to latest 3.x upgrade. Then jump over to 4.x.
 - Rector phpunit8 etc can already also be quite helpful
 - See how [manual commands](https://github.com/dereuromark/cakephp-dto/pull/20) via sed tool etc can also be quite powerful for upgrading
 - ... add yours!
+
+### You want to help?
+You can check [awesome list](https://github.com/FriendsOfCake/awesome-cakephp/wiki/4.x-upgraded-ones) and which ones can still be upgraded.
+
