@@ -15,5 +15,6 @@ Apply https://github.com/rectorphp/rector/tree/master/config/level/cakephp
 Apply first everything up to latest 3.x upgrade. Then jump over to 4.x.
 
 - Use https://github.com/rectorphp/rector/tree/master/config/level/cakephp as soon as they exist
+- Rector phpunit8 etc can already also be quite helpful
 - See how [manual commands](https://github.com/dereuromark/cakephp-dto/pull/20) via sed tool etc can also be quite powerful for upgrading
 - ... add yours!
