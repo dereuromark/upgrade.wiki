@@ -8,13 +8,13 @@ Mainly run "skeleton" task using `-o` (overwrite) if you have version control, a
 outline any updates you want to put into your application.
 Don't forget to sync files like `app.php` which are not necessarily under version control.
 
-Apply https://github.com/rectorphp/rector/tree/master/config/level/cakephp
+Apply https://github.com/rectorphp/rector/tree/master/config/set/cakephp
 
 ## Upgrading to 4.x
 
 Apply first everything up to latest 3.x upgrade. Then jump over to 4.x.
 
-- Use https://github.com/rectorphp/rector/tree/master/config/level/cakephp as soon as they exist
+- Use https://github.com/rectorphp/rector/tree/master/config/set/cakephp as soon as they exist
 - Rector phpunit8 etc can already also be quite helpful
 - See how [manual commands](https://github.com/dereuromark/cakephp-dto/pull/20) via sed tool etc can also be quite powerful for upgrading
 - ... add yours!
